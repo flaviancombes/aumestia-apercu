@@ -1,0 +1,1 @@
+function e(){let e=location.hash.slice(1),t=document.getElementById(e);t instanceof HTMLDetailsElement&&(t.open=!0)}window.addEventListener(`hashchange`,e),e();
